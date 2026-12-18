@@ -1,0 +1,15 @@
+# Python cache (workflow scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# Local scratch / run outputs (runs belong in target project workspaces)
+.agent-factory/
+*.log

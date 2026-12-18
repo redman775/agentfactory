@@ -1,0 +1,12 @@
+{
+  "name": "agent-factory",
+  "displayName": "Agent Factory",
+  "version": "2.0.0",
+  "repository": "https://github.com/redman775/agentfactory",
+  "description": "Spec-driven multi-agent pipeline for building, reviewing, testing, and releasing Rust AI applications on PC inside Antigravity.",
+  "suggestedPrompts": [
+    "Start Agent Factory to design and build a new Rust AI application",
+    "Run Agent Factory Phase 1 to draft a finalized spec for my Rust project",
+    "Resume Agent Factory from an approved finalized_spec.md in this workspace"
+  ]
+}
